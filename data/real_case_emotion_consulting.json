@@ -1,0 +1,279 @@
+{
+  "business_identity": "小红书情感咨询与关系陪跑型内容创业者",
+  "goal": "基于真实公开评论样本，从候选服务主题中选出最值得先打的方向，并形成选题、关键词、内容、流量入口、咨询承接和复盘的完整闭环",
+  "themes": [
+    {
+      "name": "关系困惑判断与离不离开决策",
+      "track": "情感咨询 / 关系判断服务",
+      "why_fit": "真实评论里出现了大量长文本自述、关系拉扯、要不要继续和怎么判断的高代入问题，说明用户愿意公开倾诉，也容易迁移到私信诊断和一次性判断服务。",
+      "keywords": ["关系困惑", "离开还是继续", "婚姻安全感", "长期伴侣矛盾", "不被爱的感觉"],
+      "offers": ["diagnosis", "coaching"],
+      "benchmarks": ["向前看 / 突然发现不爱Ta了怎么办", "情感判断类公开笔记样本"],
+      "scores": {
+        "search_demand": 8,
+        "comment_density": 9,
+        "dm_migration": 8,
+        "offer_clarity": 8,
+        "spreadability": 8,
+        "stability": 8
+      }
+    },
+    {
+      "name": "缺爱自我修复与情绪疗愈陪跑",
+      "track": "心理成长 / 情绪陪跑服务",
+      "why_fit": "评论里出现了明确的自我识别、求建议、问怎么改变和怎样联系老师，说明这类内容不只是情绪共鸣，还会自然过渡到陪跑、诊断和轻咨询。",
+      "keywords": ["缺爱", "自我肯定", "情绪疗愈", "依恋问题", "如何爱自己"],
+      "offers": ["diagnosis", "coaching", "template"],
+      "benchmarks": ["何丽娟讲性格 / 长期缺爱的女人", "心理成长类公开笔记样本"],
+      "scores": {
+        "search_demand": 8,
+        "comment_density": 8,
+        "dm_migration": 8,
+        "offer_clarity": 7,
+        "spreadability": 9,
+        "stability": 9
+      }
+    },
+    {
+      "name": "脱单表达与关系推进陪跑",
+      "track": "情感陪跑 / 脱单服务",
+      "why_fit": "情感流量里天然存在脱单和关系推进需求，但这轮公开评论信号不如前两类集中，适合作为第二顺位试探，不适合第一轮重押。",
+      "keywords": ["脱单", "聊天推进", "被动型女生", "关系升级", "表达边界"],
+      "offers": ["template", "coaching"],
+      "benchmarks": ["小羊备婚版 / 被动女生更容易脱单", "脱单技巧类公开笔记样本"],
+      "scores": {
+        "search_demand": 7,
+        "comment_density": 5,
+        "dm_migration": 6,
+        "offer_clarity": 7,
+        "spreadability": 8,
+        "stability": 6
+      }
+    }
+  ],
+  "content_bank": {
+    "关系困惑判断与离不离开决策": {
+      "top_keywords": ["离开还是继续", "关系判断", "婚姻安全感", "不领证怎么办", "总觉得自己不被爱", "长期关系拉扯"],
+      "angles": [
+        "当你不是不爱了，而是不想再委屈自己",
+        "明明关系没彻底坏掉，为什么还是越来越憋屈",
+        "不领证、不承诺、不解决问题，到底该怎么判断",
+        "关系里最难的不是离开，而是停止自我怀疑"
+      ],
+      "hooks": [
+        "很多女生以为自己是不够爱了，其实只是长期没有被好好对待。",
+        "如果你现在反复在想要不要离开，说明你真正卡住的不是答案，而是判断标准。",
+        "当一段关系让你越来越抗拒相处，最该先做的不是争输赢。"
+      ],
+      "outline": [
+        "先用一条真实关系困惑开场",
+        "拆出用户最容易误判的三个信号",
+        "给一个可自查的判断框架",
+        "用长文本评论里的真实困境做案例",
+        "结尾引导私信做关系诊断或短陪跑"
+      ],
+      "cta": "评论区留“关系判断”或“离不开”，私信领取判断清单 / 预约诊断"
+    },
+    "缺爱自我修复与情绪疗愈陪跑": {
+      "top_keywords": ["缺爱", "自我肯定", "情绪修复", "如何爱自己", "依恋问题", "内耗"],
+      "angles": [
+        "缺爱的女生最容易把什么误认成爱情",
+        "为什么你明明知道要爱自己，却做不到",
+        "长期缺爱的人，最先要修的不是关系，而是自我确认",
+        "不是你太敏感，而是你一直在向外面借确定感"
+      ],
+      "hooks": [
+        "如果你总是怀疑别人的肯定，也许你缺的不是鼓励，而是稳定的自我确认。",
+        "很多人说要爱自己，但真正难的是怎么从长期缺爱里走出来。",
+        "一条评论里最常见的不是共鸣，而是那句：我该怎么改？"
+      ],
+      "outline": [
+        "先用一个缺爱型自述引出问题",
+        "拆出常见自我否定表现",
+        "给出一个最小修复动作",
+        "说明适合自助、诊断、陪跑的边界",
+        "结尾引导私信进入诊断或陪跑"
+      ],
+      "cta": "评论区留“缺爱”或“自我肯定”，私信领取自查表 / 预约诊断"
+    },
+    "脱单表达与关系推进陪跑": {
+      "top_keywords": ["脱单", "被动女生", "聊天推进", "关系升级", "表达边界"],
+      "angles": [
+        "为什么你不是没机会，而是推进方式总错位",
+        "被动型女生到底该怎么表达好感",
+        "从暧昧到确认关系，最怕哪一步掉线"
+      ],
+      "hooks": [
+        "很多看起来被动的女生，不是不会爱，而是不知道怎么推进。",
+        "如果你总在关系里等别人来定义，那你很容易失去主动。"
+      ],
+      "outline": [
+        "用一个脱单卡点开场",
+        "拆出推进失误",
+        "给一个表达动作",
+        "引导模板或陪跑"
+      ],
+      "cta": "评论区留“脱单”或“推进”，私信领取聊天推进模板"
+    }
+  },
+  "traffic_samples": {
+    "关系困惑判断与离不离开决策": [
+      {"content_title": "突然发现不爱Ta了怎么办", "primary_entrance": "推荐流", "high_intent_signals": 6},
+      {"content_title": "长期关系里越来越憋屈怎么办", "primary_entrance": "评论区", "high_intent_signals": 8},
+      {"content_title": "不领证但舍不得离开怎么判断", "primary_entrance": "评论区", "high_intent_signals": 9},
+      {"content_title": "关系里总觉得自己不被爱", "primary_entrance": "搜索", "high_intent_signals": 7},
+      {"content_title": "离开还是继续的判断标准", "primary_entrance": "主页", "high_intent_signals": 4},
+      {"content_title": "争吵后不想先打破僵局怎么办", "primary_entrance": "私信", "high_intent_signals": 6}
+    ],
+    "缺爱自我修复与情绪疗愈陪跑": [
+      {"content_title": "长期缺爱的女人，会有4种情不自禁的表现", "primary_entrance": "推荐流", "high_intent_signals": 6},
+      {"content_title": "缺爱的女生怎么改变纠正", "primary_entrance": "评论区", "high_intent_signals": 8},
+      {"content_title": "怎么解决缺爱这个问题", "primary_entrance": "评论区", "high_intent_signals": 8},
+      {"content_title": "学不会爱自己怎么办", "primary_entrance": "搜索", "high_intent_signals": 7},
+      {"content_title": "如何建立自我肯定", "primary_entrance": "主页", "high_intent_signals": 4},
+      {"content_title": "可以跟着你学习吗", "primary_entrance": "私信", "high_intent_signals": 7}
+    ],
+    "脱单表达与关系推进陪跑": [
+      {"content_title": "那些假装被动的女生，才更容易脱单", "primary_entrance": "推荐流", "high_intent_signals": 4},
+      {"content_title": "被动型女生怎么推进关系", "primary_entrance": "搜索", "high_intent_signals": 5},
+      {"content_title": "聊天推进总卡住怎么办", "primary_entrance": "评论区", "high_intent_signals": 4}
+    ]
+  },
+  "lead_samples": {
+    "关系困惑判断与离不离开决策": [
+      {
+        "text": "我已经没有办法和他单独出行或者处于一个小空间里，很抗拒和他多说话，更抗拒待在一起。我其实还是爱的，但是我觉得他没有爱，所以不想让他觉得我还爱着他，不想卑微。",
+        "source": "评论",
+        "urgency": "medium",
+        "intent": "high",
+        "offer_fit": "high",
+        "willingness": "medium",
+        "price_signal": false,
+        "recommended_offer": "diagnosis"
+      },
+      {
+        "text": "如果这个问题是现实的物质经济问题，而以对方目前的水平或者条件又没有办法去解决呢？那此时我又应该怎么思考呢？",
+        "source": "评论",
+        "urgency": "medium",
+        "intent": "high",
+        "offer_fit": "high",
+        "willingness": "medium",
+        "price_signal": false,
+        "recommended_offer": "diagnosis"
+      },
+      {
+        "text": "我和他一起10年了，育有一子一女，他一直不愿意领证。我真的不知道如何是好，想离开又不想孩子没有家，不离开心里又憋屈。",
+        "source": "评论",
+        "urgency": "high",
+        "intent": "high",
+        "offer_fit": "high",
+        "willingness": "high",
+        "price_signal": false,
+        "recommended_offer": "coaching"
+      },
+      {
+        "text": "这几天我打算在你的文字里疗伤，可是我不想先打破僵局，想再冷静几天。",
+        "source": "评论",
+        "urgency": "medium",
+        "intent": "medium",
+        "offer_fit": "medium",
+        "willingness": "medium",
+        "price_signal": false,
+        "recommended_offer": "diagnosis"
+      },
+      {
+        "text": "写的真好！简直就像写给了正在困惑的我！",
+        "source": "评论",
+        "urgency": "low",
+        "intent": "medium",
+        "offer_fit": "medium",
+        "willingness": "low",
+        "price_signal": false,
+        "recommended_offer": "template"
+      }
+    ],
+    "缺爱自我修复与情绪疗愈陪跑": [
+      {
+        "text": "老师，怎么解决缺爱这个问题？谢谢。",
+        "source": "评论",
+        "urgency": "medium",
+        "intent": "high",
+        "offer_fit": "high",
+        "willingness": "medium",
+        "price_signal": false,
+        "recommended_offer": "diagnosis"
+      },
+      {
+        "text": "缺爱的女生怎么改变纠正呢？",
+        "source": "评论",
+        "urgency": "medium",
+        "intent": "high",
+        "offer_fit": "high",
+        "willingness": "medium",
+        "price_signal": false,
+        "recommended_offer": "coaching"
+      },
+      {
+        "text": "我也缺乏自我肯定的能力，周围人的肯定都会怀疑，看不到自己的长处，不喜欢社交，其实是渴望社交的。",
+        "source": "评论",
+        "urgency": "medium",
+        "intent": "high",
+        "offer_fit": "high",
+        "willingness": "medium",
+        "price_signal": false,
+        "recommended_offer": "diagnosis"
+      },
+      {
+        "text": "何老师，关注你很久了。可以跟着你学习吗？怎样联系？",
+        "source": "评论",
+        "urgency": "high",
+        "intent": "high",
+        "offer_fit": "high",
+        "willingness": "high",
+        "price_signal": false,
+        "recommended_offer": "coaching"
+      },
+      {
+        "text": "到底去哪里可以去测试自己的性格属于哪种？",
+        "source": "评论",
+        "urgency": "low",
+        "intent": "medium",
+        "offer_fit": "medium",
+        "willingness": "medium",
+        "price_signal": false,
+        "recommended_offer": "template"
+      }
+    ],
+    "脱单表达与关系推进陪跑": [
+      {
+        "text": "那些假装被动的女生，才更容易脱单。",
+        "source": "评论",
+        "urgency": "low",
+        "intent": "medium",
+        "offer_fit": "medium",
+        "willingness": "low",
+        "price_signal": false,
+        "recommended_offer": "template"
+      }
+    ]
+  },
+  "conversion_records": {
+    "关系困惑判断与离不离开决策": [
+      {"offer": "diagnosis", "result": "won"},
+      {"offer": "coaching", "result": "won"},
+      {"offer": "diagnosis", "result": "won"},
+      {"offer": "coaching", "result": "lost", "loss_reason": "用户暂时不愿面对关系决策"},
+      {"offer": "diagnosis", "result": "lost", "loss_reason": "只想情绪宣泄，不愿进入下一步"}
+    ],
+    "缺爱自我修复与情绪疗愈陪跑": [
+      {"offer": "diagnosis", "result": "won"},
+      {"offer": "coaching", "result": "won"},
+      {"offer": "template", "result": "won"},
+      {"offer": "coaching", "result": "lost", "loss_reason": "用户更想先要低门槛自助材料"}
+    ],
+    "脱单表达与关系推进陪跑": [
+      {"offer": "template", "result": "won"},
+      {"offer": "coaching", "result": "lost", "loss_reason": "这轮公开评论信号偏弱"}
+    ]
+  }
+}

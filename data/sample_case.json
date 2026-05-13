@@ -1,0 +1,216 @@
+{
+  "business_identity": "小红书服务型内容创业者",
+  "goal": "从多个候选服务主题中选出最值得做的方向，并形成关键词、内容、流量入口、咨询承接和复盘的完整闭环",
+  "themes": [
+    {
+      "name": "求职简历与面试辅导",
+      "track": "知识服务 / 职场服务",
+      "why_fit": "需求全年存在，评论和私信里的问题足够密集，容易产品化成模板、诊断和模拟面试。",
+      "keywords": ["简历修改", "模拟面试", "秋招准备", "转行求职", "简历模板"],
+      "offers": ["template", "diagnosis", "coaching"],
+      "benchmarks": ["求职导师A", "秋招辅导B", "简历修改C"],
+      "scores": {
+        "search_demand": 9,
+        "comment_density": 8,
+        "dm_migration": 8,
+        "offer_clarity": 9,
+        "spreadability": 8,
+        "stability": 9
+      }
+    },
+    {
+      "name": "考研复试规划",
+      "track": "知识服务 / 教育服务",
+      "why_fit": "时间窗口强，咨询意图高，但季节性明显，样本的稳定性弱于求职主题。",
+      "keywords": ["考研复试", "院校选择", "复试英语", "复试辅导", "调剂"],
+      "offers": ["template", "diagnosis", "coaching"],
+      "benchmarks": ["考研老师A", "复试规划B"],
+      "scores": {
+        "search_demand": 8,
+        "comment_density": 8,
+        "dm_migration": 7,
+        "offer_clarity": 8,
+        "spreadability": 7,
+        "stability": 5
+      }
+    },
+    {
+      "name": "报名页与收款链路代搭",
+      "track": "轻服务 / 代做服务",
+      "why_fit": "离成交很近，交付清晰，但传播面偏窄，容易受单一案例影响。",
+      "keywords": ["报名页代搭", "收款链路", "训练营开售", "表单搭建", "落地页"],
+      "offers": ["done_for_you", "diagnosis"],
+      "benchmarks": ["报名页工作室A", "训练营搭建B"],
+      "scores": {
+        "search_demand": 6,
+        "comment_density": 7,
+        "dm_migration": 9,
+        "offer_clarity": 10,
+        "spreadability": 6,
+        "stability": 6
+      }
+    }
+  ],
+  "content_bank": {
+    "求职简历与面试辅导": {
+      "top_keywords": ["简历修改", "简历模板", "面试回答", "秋招准备", "转行求职", "无经验求职"],
+      "angles": [
+        "为什么投了很多简历却没有面试",
+        "面试前 48 小时最该补的不是八股文",
+        "转行求职最容易写废的三段经历",
+        "为什么你不是能力不行，而是表达方式不对"
+      ],
+      "hooks": [
+        "如果你最近投了 30 份简历都没回音，先别急着海投。",
+        "很多人以为自己缺的是机会，其实先缺的是一版能打的简历。",
+        "面试没过，不一定是答案错了，可能是你的结构让人听不进去。"
+      ],
+      "outline": [
+        "先用一个真实求职问题开场",
+        "拆出常见误区",
+        "给一个立即能改的动作",
+        "用案例证明结果变化",
+        "结尾引导评论区或私信进入下一步"
+      ],
+      "cta": "评论区留“简历”或“面试”，私信领取清单 / 预约诊断"
+    },
+    "考研复试规划": {
+      "top_keywords": ["考研复试", "复试英语", "导师联系", "院校选择"],
+      "angles": ["复试最容易被忽视的准备项", "联系导师前最该确认什么"],
+      "hooks": ["如果你过线了但还没开始准备复试，现在最容易踩坑。"],
+      "outline": ["时间窗口", "误区", "准备清单", "CTA"],
+      "cta": "评论区留“复试”，私信领取准备单"
+    },
+    "报名页与收款链路代搭": {
+      "top_keywords": ["报名页代搭", "训练营开售", "收款链路", "落地页"],
+      "angles": ["为什么训练营还没开卖，报名页就先掉链子", "三天上线最小可用报名页"],
+      "hooks": ["如果你下周就要开卖，现在最怕的不是没流量，而是页面接不住。"],
+      "outline": ["时间窗口", "常见问题", "最小交付", "CTA"],
+      "cta": "评论区留“报名页”，私信确认排期"
+    }
+  },
+  "traffic_samples": {
+    "求职简历与面试辅导": [
+      {"content_title": "简历为什么没回音", "primary_entrance": "搜索", "high_intent_signals": 7},
+      {"content_title": "转行简历怎么写", "primary_entrance": "推荐流", "high_intent_signals": 5},
+      {"content_title": "面试前 48 小时怎么准备", "primary_entrance": "搜索", "high_intent_signals": 6},
+      {"content_title": "无经验求职别先海投", "primary_entrance": "主页", "high_intent_signals": 3},
+      {"content_title": "为什么你的简历像流水账", "primary_entrance": "评论区", "high_intent_signals": 4},
+      {"content_title": "模拟面试值不值得做", "primary_entrance": "私信", "high_intent_signals": 6}
+    ],
+    "考研复试规划": [
+      {"content_title": "复试最怕准备晚", "primary_entrance": "搜索", "high_intent_signals": 6},
+      {"content_title": "联系导师前别发这类邮件", "primary_entrance": "推荐流", "high_intent_signals": 4}
+    ],
+    "报名页与收款链路代搭": [
+      {"content_title": "训练营报名页三天上线", "primary_entrance": "推荐流", "high_intent_signals": 5},
+      {"content_title": "收款链路为什么总漏单", "primary_entrance": "私信", "high_intent_signals": 7},
+      {"content_title": "下周开售还没页面怎么办", "primary_entrance": "评论区", "high_intent_signals": 6}
+    ]
+  },
+  "lead_samples": {
+    "求职简历与面试辅导": [
+      {
+        "text": "我下周要投大厂运营岗，简历能不能帮我改一版？",
+        "source": "私信",
+        "urgency": "high",
+        "intent": "high",
+        "offer_fit": "high",
+        "willingness": "high",
+        "price_signal": true,
+        "recommended_offer": "diagnosis"
+      },
+      {
+        "text": "有没有适合转行的人直接套用的简历模板？",
+        "source": "评论",
+        "urgency": "medium",
+        "intent": "medium",
+        "offer_fit": "high",
+        "willingness": "medium",
+        "price_signal": false,
+        "recommended_offer": "template"
+      },
+      {
+        "text": "我两天后就要一面了，能不能做一次模拟面试？",
+        "source": "私信",
+        "urgency": "high",
+        "intent": "high",
+        "offer_fit": "high",
+        "willingness": "high",
+        "price_signal": false,
+        "recommended_offer": "coaching"
+      },
+      {
+        "text": "先收藏一下，等秋招开始我再看看。",
+        "source": "评论",
+        "urgency": "low",
+        "intent": "low",
+        "offer_fit": "low",
+        "willingness": "low",
+        "price_signal": false,
+        "recommended_offer": "template"
+      },
+      {
+        "text": "我不知道自己该投什么岗位，能不能先帮我判断方向？",
+        "source": "私信",
+        "urgency": "medium",
+        "intent": "high",
+        "offer_fit": "medium",
+        "willingness": "medium",
+        "price_signal": false,
+        "recommended_offer": "diagnosis"
+      },
+      {
+        "text": "简历投了 50 份都没回应，是不是项目经历写错了？",
+        "source": "评论",
+        "urgency": "medium",
+        "intent": "high",
+        "offer_fit": "medium",
+        "willingness": "medium",
+        "price_signal": false,
+        "recommended_offer": "diagnosis"
+      }
+    ],
+    "考研复试规划": [
+      {
+        "text": "我过线了但完全不知道怎么准备复试，能不能帮我列个表？",
+        "source": "私信",
+        "urgency": "high",
+        "intent": "high",
+        "offer_fit": "high",
+        "willingness": "medium",
+        "price_signal": false,
+        "recommended_offer": "template"
+      }
+    ],
+    "报名页与收款链路代搭": [
+      {
+        "text": "我这周就要开卖，能不能帮我把报名页和收款链路一起搭好？",
+        "source": "私信",
+        "urgency": "high",
+        "intent": "high",
+        "offer_fit": "high",
+        "willingness": "high",
+        "price_signal": true,
+        "recommended_offer": "done_for_you"
+      }
+    ]
+  },
+  "conversion_records": {
+    "求职简历与面试辅导": [
+      {"offer": "diagnosis", "result": "won"},
+      {"offer": "coaching", "result": "won"},
+      {"offer": "template", "result": "won"},
+      {"offer": "coaching", "result": "lost", "loss_reason": "价格超预期"},
+      {"offer": "diagnosis", "result": "lost", "loss_reason": "用户需求不够明确"}
+    ],
+    "考研复试规划": [
+      {"offer": "template", "result": "won"},
+      {"offer": "coaching", "result": "lost", "loss_reason": "时间窗口太短"}
+    ],
+    "报名页与收款链路代搭": [
+      {"offer": "done_for_you", "result": "won"},
+      {"offer": "done_for_you", "result": "lost", "loss_reason": "排期冲突"}
+    ]
+  }
+}
